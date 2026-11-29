@@ -1,0 +1,67 @@
+{
+  "benefits" : [
+    "Builds discipline and self-trust",
+    "Small daily steps compound over time",
+    "Makes progress visible and keeps motivation alive",
+    "Reduces procrastination and decision fatigue",
+    "Leaves a good habit as a legacy for my family"
+  ],
+  "blogURL" : "",
+  "color2Hex" : "#A52A1D",
+  "colorHex" : "#F2711C",
+  "defaultHours" : [
+    8
+  ],
+  "email" : "",
+  "emoji" : "🔥",
+  "enableBlog" : false,
+  "enableContact" : false,
+  "enableSocial" : false,
+  "iconStyle" : "text",
+  "iconText" : "a1",
+  "name" : "Allah 1",
+  "phone" : "",
+  "repoURL" : "https:\/\/github.com\/theikbhal\/allah-1",
+  "slug" : "allah-1",
+  "socials" : [
+
+  ],
+  "symbol" : "flame.fill",
+  "tagline" : "Show up every day. Small steps, every day.",
+  "verses" : [
+    {
+      "source" : "Sahih al-Bukhari 6464, Sahih Muslim 783",
+      "text" : "The most beloved deeds to Allah are the most consistent, even if small.",
+      "title" : "Consistency"
+    },
+    {
+      "source" : "Sahih Muslim 2664",
+      "text" : "Strive for what benefits you, seek help from Allah and do not give up.",
+      "title" : "Strive"
+    },
+    {
+      "source" : "Quran 3:200",
+      "text" : "O you who believe, be patient, be steadfast, remain ready, and fear Allah that you may succeed.",
+      "title" : "Patience"
+    },
+    {
+      "source" : "Quran 53:39",
+      "text" : "Man will have nothing except what he strives for.",
+      "title" : "Effort"
+    },
+    {
+      "source" : "Quran 13:11",
+      "text" : "Allah does not change the condition of a people until they change what is in themselves.",
+      "title" : "Change"
+    },
+    {
+      "source" : "Quran 94:5-6",
+      "text" : "Indeed, with hardship comes ease.",
+      "title" : "Ease"
+    }
+  ],
+  "videos" : [
+
+  ],
+  "why" : "I want to become consistent in what matters. Every day I show up is a vote for the person I want to become, a step toward pleasing Allah, and a benefit to my family."
+}
